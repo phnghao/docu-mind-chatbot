@@ -1,7 +1,7 @@
 [project]
 name = "docu-mind-chatbot"
 version = "0.1.0"
-description = "Add your description here"
+description = "Personal Chatbot project"
 readme = "README.md"
 authors = [
     { name = "phnghao", email = "phnghao2005@gmail.com" }
