@@ -1,0 +1,28 @@
+[project]
+name = "docu-mind-chatbot"
+version = "0.1.0"
+description = "Personal Chatbot project"
+readme = "README.md"
+authors = [
+    { name = "phnghao", email = "phnghao2005@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+docu-mind-chatbot = "docu_mind_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+]
